@@ -39,7 +39,7 @@ Update pip
 
 3. ``python setup.py sdist bdist_wheel``
 
-4. first time: register project (here for test PyPi):
+4. register project version (here for test PyPi):
 
    ``twine register -r pypitest dist/seekpath-X.X.X.tar.gz``
 
