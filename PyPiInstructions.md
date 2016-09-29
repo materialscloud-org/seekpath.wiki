@@ -25,7 +25,9 @@ First, update ``__version__`` in the code, commit and create a new tag 'vX.X.X' 
 3. ``python setup.py sdist bdist_wheel``
 
 4. first time: register project (here for test PyPi):
+
    ``twine register -r pypitest dist/seekpath-X.X.X.tar.gz``
+
    ``twine register -r pypitest dist/seekpath-X.X.X-py2-none-any.whl``
 
 4. upload the package
