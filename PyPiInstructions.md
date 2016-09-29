@@ -1,13 +1,14 @@
 Instructions on how to upload a package on PyPi
 ===============================================
 
-Since I always forget, here are some instructions:
+Since I always forget, here are some instructions.
 
-First, update ``__version__`` in the code, commit and create a new tag 'vX.X.X' (remember to push it). Then:
+Only once
+---------
 
-1. ``pip install twine`` (only once)
+- ``pip install twine`` (only once)
 
-2. create ``~/.pypirc``:
+- create ``~/.pypirc``:
 
     [distutils]
     index-servers =
@@ -21,6 +22,20 @@ First, update ``__version__`` in the code, commit and create a new tag 'vX.X.X' 
     [pypitest]
     repository=https://testpypi.python.org/pypi
     username=gio.piz
+
+Commits and tags in the code
+----------------------------
+- First, update ``__version__`` in the code
+- commit and create a new tag 'vX.X.X' (remember to push it)
+- merge also into ``master``. 
+
+Then:
+
+Update pip
+----------
+1. clear the ``build/``, ``dist`` and ``seekpath.egg-info`` folders
+
+2. ``git pull`` (possibly then checking out the tag to be sure of the version we are at)
 
 3. ``python setup.py sdist bdist_wheel``
 
