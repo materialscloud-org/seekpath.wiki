@@ -31,6 +31,7 @@ First, update ``__version__`` in the code, commit and create a new tag 'vX.X.X' 
    ``twine register -r pypitest dist/seekpath-X.X.X-py2-none-any.whl``
 
 4. upload the package
+
    ``twine upload -r pypitest dist/*``
 
 5. to test:
