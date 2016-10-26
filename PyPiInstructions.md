@@ -37,7 +37,7 @@ Update pip
 
 2. ``git pull`` (possibly then checking out the tag to be sure of the version we are at)
 
-3. ``python setup.py sdist bdist_wheel``
+3. ``python setup.py sdist bdist_wheel --universal``
 
 4. register project version (here for test PyPi):
 
