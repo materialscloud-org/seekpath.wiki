@@ -43,7 +43,7 @@ Update pip
 
    ``twine register -r pypitest dist/seekpath-X.X.X.tar.gz``
 
-   ``twine register -r pypitest dist/seekpath-X.X.X-py2-none-any.whl``
+   ``twine register -r pypitest dist/seekpath-X.X.X-py2.py3-none-any.whl``
 
 4. upload the package
 
