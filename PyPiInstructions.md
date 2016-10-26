@@ -53,3 +53,5 @@ Update pip
    ``pip install -i https://testpypi.python.org/pypi seekpath``
 
 If all works, do the same on the main repo (remove ``-r`` options or ``-i`` options of pip).
+
+(Note: often the last step might not work if one of the packages in the dependencies is not in testpypi...)
