@@ -41,17 +41,13 @@ Update pip
 
 4. register project version (here for test PyPi):
 
-   ``twine register -r pypitest dist/seekpath-X.X.X.tar.gz``
+   ``twine register dist/seekpath-X.X.X.tar.gz``
 
-   ``twine register -r pypitest dist/seekpath-X.X.X-py2.py3-none-any.whl``
+   ``twine register dist/seekpath-X.X.X-py2.py3-none-any.whl``
 
 4. upload the package
 
-   ``twine upload -r pypitest dist/*``
+   ``twine upload  dist/*``
 
-5. to test:
-   ``pip install -i https://testpypi.python.org/pypi seekpath``
-
-If all works, do the same on the main repo (remove ``-r`` options or ``-i`` options of pip).
-
-(Note: often the last step might not work if one of the packages in the dependencies is not in testpypi...)
+(to test:
+   ``pip install seekpath``)
