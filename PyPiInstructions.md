@@ -39,12 +39,6 @@ Update pip
 
 3. ``python setup.py sdist bdist_wheel --universal``
 
-4. register project version (here for test PyPi):
-
-   ``twine register dist/seekpath-X.X.X.tar.gz``
-
-   ``twine register dist/seekpath-X.X.X-py2.py3-none-any.whl``
-
 4. upload the package
 
    ``twine upload  dist/*``
