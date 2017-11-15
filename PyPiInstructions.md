@@ -9,20 +9,20 @@ Only once
 - ``pip install twine`` (only once)
 
 - create ``~/.pypirc``:
-
+  ```
     [distutils]
     index-servers =
       pypi
       pypitest
 
     [pypi]
-    repository=https://pypi.python.org/pypi
+    
     username=gio.piz
     
     [pypitest]
     repository=https://testpypi.python.org/pypi
     username=gio.piz
-
+  ```
 Commits and tags in the code
 ----------------------------
 - First, update ``__version__`` in the code
