@@ -15,8 +15,7 @@ Only once
       pypi
       pypitest
 
-    [pypi]
-    
+    [pypi]    
     username=gio.piz
     
     [pypitest]
